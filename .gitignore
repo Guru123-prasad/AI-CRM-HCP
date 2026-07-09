@@ -1,0 +1,18 @@
+# Python
+backend/.env
+backend/venv/
+backend/__pycache__/
+backend/crm.db
+*.pyc
+*.db
+
+# React
+frontend/node_modules/
+node_modules/
+frontend/dist/
+dist/
+
+# VS Code
+.vscode/
+.idea/
+.DS_Store
